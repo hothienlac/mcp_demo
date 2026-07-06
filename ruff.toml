@@ -1,0 +1,30 @@
+exclude = ["venv", ".venv", "__pycache__", "env", ".env", ".git"]
+
+line-length = 100
+
+lint.select = [
+    "E",
+    "F",
+    "W",
+    "I",
+    "N",
+    "B",
+    "UP",
+    "C90",
+    "A",
+    "C4",
+    "SIM",
+    "T",
+    "PT",
+    "RET",
+    "ARG",
+    "DTZ",
+    "ERA",
+    "PD",
+    "PGH",
+    "PL",
+    "TRY",
+    "NPY",
+    "RUF",
+]
+unsafe-fixes = false
